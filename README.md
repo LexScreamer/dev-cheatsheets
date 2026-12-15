@@ -12,6 +12,7 @@ Practical, example-first cheatsheets for everyday developer tasks. No fluff — 
 | [encoding.md](encoding.md) | UTF-8 vs Windows-1251, mojibake diagnosis, why "?" means data loss |
 | [timestamps.md](timestamps.md) | Unix time: seconds vs milliseconds, negative values, year 2038, ISO 8601 |
 | [ascii.md](ascii.md) | 128-char ASCII table, control characters, escape-vs-byte confusion, line endings |
+| [url-encoding.md](url-encoding.md) | Percent-encoding layers,  vs , slug rules, UTF-8 bytes in URLs |
 
 ## Format
 
